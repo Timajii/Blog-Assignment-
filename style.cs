@@ -1,0 +1,55 @@
+body{
+    border: 16px solid #bdc3c7;
+    margin: 20px auto;
+    max-width: 700px;
+    min-width: 80%;
+    padding: 20px;
+    font-weight: 400;
+    font-family: montserrat, source code pro, sans-serif ;
+    background-color: #ecf0f1;
+}
+
+.date{
+    color: #3498db;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
+    font-size: 1.2rem;  
+
+}
+
+h2{
+    color: #2c3e50;
+    font-weight: 800;
+    font-size: 2.0rem;
+    margin: 0;
+    padding: 0; 
+}
+
+
+
+
+.no{
+    border-left: 5px solid #bdc3c7;
+    padding-left: 5px;
+}
+
+.date2{
+    color: rgb(103, 176, 201);
+    text-transform: uppercase;
+    letter-spacing: 0.2rem;
+}
+
+h2{
+    text-transform: capitalize;
+}
+
+hr{
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+}
+
+.post{
+    margin-bottom: 20px;
+}
